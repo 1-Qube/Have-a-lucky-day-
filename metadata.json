@@ -1,0 +1,6 @@
+{
+  "name": "Daily Luck & Affirmations",
+  "description": "Wishes you a lucky day every morning and delivers daily positive affirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
